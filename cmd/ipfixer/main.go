@@ -227,7 +227,7 @@ func describeRules(ctx context.Context, c *ec2.Client, ruleIDs []string) ([]type
 	return out.SecurityGroupRules, nil
 }
 
-var regionRe = regexp.MustCompile(`^[a-z]{2}(?:-[a-z0-9]+)+-\\d+$`)
+var regionRe = regexp.MustCompile(`^[a-z]{2}(?:-[a-z0-9]+)+-\d+$`)
 
 func validateRegion(region string) error {
 	if !regionRe.MatchString(region) {
